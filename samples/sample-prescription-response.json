@@ -1,0 +1,19 @@
+{
+  "type": "prescription",
+  "demo": true,
+  "lang": "bn",
+  "result": {
+    "is_prescription": true,
+    "doctor": { "name": "ডা. নমুনা চিকিৎসক (ডেমো)", "qualification": "MBBS", "chamber": "নমুনা চেম্বার, ঢাকা" },
+    "date": "15/12/2026",
+    "patient": { "name": "নমুনা রোগী", "age": "35", "sex": "পুরুষ" },
+    "medicines": [
+      { "name": "Napa", "generic": "paracetamol", "strength": "500 mg", "form": "tablet", "frequency": "1+1+1", "meal_timing": "after", "duration": "৫ দিন", "confidence": "high", "readable": true, "db_match": true },
+      { "name": "Seclo", "generic": "omeprazole", "strength": "20 mg", "form": "capsule", "frequency": "1+0+1", "meal_timing": "before", "duration": "১৪ দিন", "confidence": "high", "readable": true, "db_match": true },
+      { "name": null, "frequency": "1+0+1", "confidence": "low", "readable": false }
+    ],
+    "warnings": [
+      { "type": "unclear", "severity": "medium", "text": "১টি লাইন স্পষ্ট পড়া যায়নি বা নিশ্চিত নয়। সেগুলো ফার্মাসিস্ট বা ডাক্তারকে জিজ্ঞাসা করুন।" }
+    ]
+  }
+}

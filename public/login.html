@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>লগইন · বাংলা কেয়ার ভিশন এআই</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/panel.css">
+</head>
+<body class="panel-page">
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/"><span class="logo" data-icon="heart"></span><span data-i18n="brand"></span></a>
+      <div class="tools" style="margin-left:auto">
+        <button id="langBtn" class="icon-btn" type="button"><span data-icon="languages"></span><span id="langLabel"></span></button>
+        <button id="themeBtn" class="icon-btn" type="button" data-i18n-aria="theme"><span id="themeIcon" data-icon="moon"></span></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="card auth-card">
+      <h1 style="font-size:1.6rem" data-i18n="l_title"></h1>
+      <div class="auth-tabs" role="tablist">
+        <button type="button" role="tab" id="tabLogin" aria-selected="true" data-i18n="tab_login"></button>
+        <button type="button" role="tab" id="tabReg" aria-selected="false" data-i18n="tab_register"></button>
+      </div>
+      <div id="err" class="err" role="alert" hidden></div>
+      <form id="authForm" novalidate>
+        <div class="field" id="nameField" hidden><label for="fName" data-i18n="f_name"></label><input id="fName" type="text" autocomplete="name" maxlength="80"></div>
+        <div class="field"><label for="fEmail" data-i18n="f_email"></label><input id="fEmail" type="email" autocomplete="email" inputmode="email" maxlength="254"></div>
+        <div class="field"><label for="fPass" data-i18n="f_password"></label><input id="fPass" type="password" autocomplete="current-password" maxlength="128"><small class="muted" id="pwHint" hidden data-i18n="f_pw_hint"></small></div>
+        <button class="btn primary lg" id="submitBtn" type="submit" style="width:100%"></button>
+      </form>
+      <p class="muted" style="margin:16px 0 0" data-i18n="l_note"></p>
+      <p style="margin:12px 0 0"><a href="/" data-i18n="home"></a></p>
+    </div>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/js/icons.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

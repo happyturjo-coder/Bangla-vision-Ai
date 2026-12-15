@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>বাংলা কেয়ার ভিশন এআই</title>
+  <meta name="description" content="প্রেসক্রিপশন পড়ুন ও ত্বকের সমস্যা স্ক্যান করুন সহজ বাংলায়। Bangla Care Vision AI.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/panel.css">
+</head>
+<body>
+  <a class="skip" href="#app" data-i18n="skip">মূল অংশে যান</a>
+
+  <header class="site-header no-print">
+    <div class="wrap bar">
+      <a class="brand" href="#/home">
+        <span class="logo" data-icon="heart"></span>
+        <span data-i18n="brand">বাংলা কেয়ার ভিশন এআই</span>
+      </a>
+      <nav id="nav" aria-label="Main">
+        <a href="#/home" data-route="home" data-i18n="nav_home">হোম</a>
+        <a href="#/prescription" data-route="prescription" data-i18n="nav_rx">প্রেসক্রিপশন</a>
+        <a href="#/skin" data-route="skin" data-i18n="nav_skin">ত্বক স্ক্যান</a>
+        <a href="#/history" data-route="history" data-i18n="nav_history">ইতিহাস</a>
+        <a href="#/about" data-route="about" data-i18n="nav_about">সম্পর্কে</a>
+        <a href="#/contact" data-route="contact" data-i18n="nav_contact">যোগাযোগ</a>
+      </nav>
+      <div class="tools">
+        <button id="langBtn" class="icon-btn" type="button"><span data-icon="languages"></span><span id="langLabel">English</span></button>
+        <button id="themeBtn" class="icon-btn" type="button" data-i18n-aria="theme_toggle"><span id="themeIcon" data-icon="moon"></span></button>
+        <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="disclaimer-bar no-print" role="note">
+    <div class="wrap"><span data-icon="info"></span><span data-i18n="disclaimer_short">এটি চিকিৎসকের বিকল্প নয়।</span></div>
+  </div>
+
+  <main id="app" tabindex="-1">
+
+    <!-- HOME -->
+    <section class="page" data-page="home">
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <h1 data-i18n="hero_title"></h1>
+            <p class="lead" data-i18n="hero_sub"></p>
+            <div class="row">
+              <a class="btn primary lg" href="#/prescription"><span data-icon="pill"></span><span data-i18n="cta_rx"></span></a>
+              <a class="btn lg" href="#/skin"><span data-icon="scan"></span><span data-i18n="cta_skin"></span></a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orb"></div>
+            <div class="chip c1"><span data-icon="pill"></span></div>
+            <div class="chip c2"><span data-icon="scan"></span></div>
+            <div class="chip c3"><span data-icon="shield"></span></div>
+            <div class="chip c4"><span data-icon="heart"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap section">
+        <h2 data-i18n="how_title"></h2>
+        <ol class="steps">
+          <li><span class="num" data-num="1">১</span><h3 data-i18n="step1_t"></h3><p data-i18n="step1_d"></p></li>
+          <li><span class="num" data-num="2">২</span><h3 data-i18n="step2_t"></h3><p data-i18n="step2_d"></p></li>
+          <li><span class="num" data-num="3">৩</span><h3 data-i18n="step3_t"></h3><p data-i18n="step3_d"></p></li>
+        </ol>
+      </div>
+
+      <div class="wrap section">
+        <h2 data-i18n="feat_title"></h2>
+        <div class="grid3">
+          <article class="card feat"><span class="fi" data-icon="pill"></span><h3 data-i18n="f1_t"></h3><p data-i18n="f1_d"></p></article>
+          <article class="card feat"><span class="fi" data-icon="scan"></span><h3 data-i18n="f2_t"></h3><p data-i18n="f2_d"></p></article>
+          <article class="card feat"><span class="fi" data-icon="languages"></span><h3 data-i18n="f3_t"></h3><p data-i18n="f3_d"></p></article>
+          <article class="card feat"><span class="fi" data-icon="alert"></span><h3 data-i18n="f4_t"></h3><p data-i18n="f4_d"></p></article>
+          <article class="card feat"><span class="fi" data-icon="volume"></span><h3 data-i18n="f5_t"></h3><p data-i18n="f5_d"></p></article>
+          <article class="card feat"><span class="fi" data-icon="bell"></span><h3 data-i18n="f6_t"></h3><p data-i18n="f6_d"></p></article>
+        </div>
+      </div>
+
+      <div class="wrap section">
+        <div class="emergency" role="note">
+          <span data-icon="phone"></span>
+          <div><strong data-i18n="emergency_title"></strong> <span data-i18n="emergency_text"></span></div>
+        </div>
+      </div>
+
+      <div class="wrap section narrow">
+        <h2 data-i18n="faq_title"></h2>
+        <details class="faq"><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+        <details class="faq"><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+        <details class="faq"><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+        <details class="faq"><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+      </div>
+    </section>
+
+    <!-- PRESCRIPTION -->
+    <section class="page" data-page="prescription" hidden>
+      <div class="wrap narrow section">
+        <h1 data-i18n="rx_title"></h1>
+        <p class="lead" data-i18n="rx_lead"></p>
+        <label class="consent card"><input type="checkbox" class="consent-box"><span data-i18n="consent_text"></span></label>
+        <div data-uploader="rx"></div>
+        <div id="rxResult" class="result-area" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SKIN -->
+    <section class="page" data-page="skin" hidden>
+      <div class="wrap narrow section">
+        <h1 data-i18n="skin_title"></h1>
+        <p class="lead" data-i18n="skin_lead"></p>
+        <div class="card tips">
+          <h3 data-i18n="skin_tips_title"></h3>
+          <ul data-i18n-list="tips"></ul>
+        </div>
+        <label class="consent card"><input type="checkbox" class="consent-box"><span data-i18n="consent_text"></span></label>
+        <div data-uploader="skin"></div>
+
+        <fieldset class="card questionnaire" id="skinQ">
+          <legend data-i18n="q_title"></legend>
+          <div class="field">
+            <label for="qDuration" data-i18n="q_duration"></label>
+            <select id="qDuration">
+              <option value="" data-i18n="d_unknown"></option>
+              <option value="lt3d" data-i18n="d_lt3d"></option>
+              <option value="lt1w" data-i18n="d_lt1w"></option>
+              <option value="lt1m" data-i18n="d_lt1m"></option>
+              <option value="gt1m" data-i18n="d_gt1m"></option>
+            </select>
+          </div>
+          <div class="chips">
+            <label class="check"><input type="checkbox" id="qItching"><span data-i18n="q_itching"></span></label>
+            <label class="check"><input type="checkbox" id="qPain"><span data-i18n="q_pain"></span></label>
+            <label class="check"><input type="checkbox" id="qSpreading"><span data-i18n="q_spreading"></span></label>
+            <label class="check"><input type="checkbox" id="qFever"><span data-i18n="q_fever"></span></label>
+            <label class="check"><input type="checkbox" id="qBleeding"><span data-i18n="q_bleeding"></span></label>
+            <label class="check"><input type="checkbox" id="qMole"><span data-i18n="q_mole"></span></label>
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="qAge" data-i18n="q_age"></label>
+              <input id="qAge" type="number" inputmode="numeric" min="0" max="120">
+            </div>
+            <div class="field">
+              <label for="qAllergies" data-i18n="q_allergies"></label>
+              <input id="qAllergies" type="text" maxlength="200" data-i18n-ph="q_allergies_ph">
+            </div>
+          </div>
+        </fieldset>
+
+        <div id="skinResult" class="result-area" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="page" data-page="history" hidden>
+      <div class="wrap narrow section">
+        <h1 data-i18n="h_title"></h1>
+        <p class="lead" data-i18n="h_lead"></p>
+        <p class="note"><span data-icon="lock"></span><span data-i18n="h_local_note"></span></p>
+        <div id="historyList"></div>
+        <button id="historyClear" class="btn danger" type="button" hidden><span data-icon="trash"></span><span data-i18n="h_clear"></span></button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="page" data-page="about" hidden>
+      <div class="wrap narrow section prose">
+        <h1 data-i18n="about_title"></h1>
+        <div data-i18n-paras="about_items"></div>
+        <div class="emergency" role="note">
+          <span data-icon="phone"></span>
+          <div><strong data-i18n="emergency_title"></strong> <span data-i18n="emergency_text"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="page" data-page="privacy" hidden>
+      <div class="wrap narrow section prose">
+        <h1 data-i18n="privacy_title"></h1>
+        <ul data-i18n-list="privacy_items"></ul>
+      </div>
+    </section>
+
+    <!-- TERMS -->
+    <section class="page" data-page="terms" hidden>
+      <div class="wrap narrow section prose">
+        <h1 data-i18n="terms_title"></h1>
+        <ul data-i18n-list="terms_items"></ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page" data-page="contact" hidden>
+      <div class="wrap narrow section">
+        <h1 data-i18n="contact_title"></h1>
+        <p class="lead" data-i18n="contact_lead"></p>
+        <form id="contactForm" class="card">
+          <div class="field"><label for="cName" data-i18n="c_name"></label><input id="cName" type="text" maxlength="100" required></div>
+          <div class="field"><label for="cMsg" data-i18n="c_msg"></label><textarea id="cMsg" rows="5" maxlength="2000" required></textarea></div>
+          <button class="btn primary" type="submit"><span data-icon="mail"></span><span data-i18n="c_send"></span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap foot">
+      <div>
+        <strong data-i18n="brand"></strong>
+        <p class="muted" data-i18n="foot_note"></p>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#/about" data-i18n="nav_about"></a>
+        <a href="#/privacy" data-i18n="privacy_title"></a>
+        <a href="#/terms" data-i18n="terms_title"></a>
+        <a href="#/contact" data-i18n="nav_contact"></a>
+      </nav>
+      <p class="muted" data-i18n="foot_copy"></p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="reminderDialog">
+    <form method="dialog" class="dlg">
+      <h2 data-i18n="rem_title"></h2>
+      <p data-i18n="rem_lead"></p>
+      <div id="reminderBody"></div>
+      <p class="note"><span data-icon="info"></span><span data-i18n="rem_note"></span></p>
+      <div class="row">
+        <button id="reminderSave" class="btn primary" type="button"><span data-icon="bell"></span><span data-i18n="rem_save"></span></button>
+        <button class="btn" value="close" data-i18n="rem_close"></button>
+      </div>
+      <h3 data-i18n="rem_list"></h3>
+      <ul id="reminderList" class="rem-list"></ul>
+    </form>
+  </dialog>
+
+  <dialog id="historyDialog">
+    <div class="dlg">
+      <div class="row between no-print"><h2 id="historyDlgTitle"></h2><button id="historyDlgClose" class="icon-btn" type="button" data-i18n-aria="close"><span data-icon="x"></span></button></div>
+      <div id="historyDlgBody" class="result-area"></div>
+    </div>
+  </dialog>
+
+  <script src="/js/icons.js"></script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/auth-nav.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

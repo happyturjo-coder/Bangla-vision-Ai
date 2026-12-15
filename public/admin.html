@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>অ্যাডমিন প্যানেল · বাংলা কেয়ার ভিশন এআই</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/panel.css">
+</head>
+<body class="panel-page">
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/"><span class="logo" data-icon="shield"></span><span data-i18n="a_title"></span></a>
+      <div class="tools" style="margin-left:auto">
+        <a class="icon-btn acct-link" href="/panel" data-i18n="p_title"></a>
+        <button id="langBtn" class="icon-btn" type="button"><span data-icon="languages"></span><span id="langLabel"></span></button>
+        <button id="themeBtn" class="icon-btn" type="button" data-i18n-aria="theme"><span id="themeIcon" data-icon="moon"></span></button>
+        <button id="logoutBtn" class="icon-btn" type="button" data-i18n="logout"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main" hidden>
+    <div class="panel-head">
+      <h1 data-i18n="a_title"></h1>
+      <p class="muted" data-i18n="a_privacy"></p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs">
+      <button type="button" role="tab" data-tab="dash" data-i18n="tab_dash"></button>
+      <button type="button" role="tab" data-tab="users" data-i18n="tab_users"></button>
+      <button type="button" role="tab" data-tab="activity" data-i18n="tab_activity"></button>
+      <button type="button" role="tab" data-tab="meds" data-i18n="tab_meds"></button>
+      <button type="button" role="tab" data-tab="settings" data-i18n="tab_settings"></button>
+    </div>
+
+    <section data-pane="dash" hidden>
+      <div class="stats" id="stats"></div>
+      <div class="grid2">
+        <div class="card"><h3 data-i18n="chart_title"></h3><div class="bars" id="bars"></div>
+          <div class="legend"><span><i class="rx" style="background:var(--primary)"></i><span data-i18n="t_prescription"></span></span><span><i style="background:#f59e0b"></i><span data-i18n="t_skin"></span></span></div></div>
+        <div class="card"><h3 data-i18n="sys_title"></h3><dl class="kv" id="sys"></dl></div>
+      </div>
+    </section>
+
+    <section data-pane="users" hidden>
+      <div class="toolbar"><input class="grow" id="uSearch" type="search" data-i18n-ph="u_search" aria-label="search"></div>
+      <div id="tempBox" class="tempbox" hidden></div>
+      <div class="tablewrap"><table class="data"><thead><tr>
+        <th data-i18n="u_user"></th><th data-i18n="u_role"></th><th data-i18n="u_status"></th><th data-i18n="u_joined"></th><th data-i18n="u_last"></th><th data-i18n="u_saved"></th><th data-i18n="u_actions"></th>
+      </tr></thead><tbody id="uBody"></tbody></table></div>
+    </section>
+
+    <section data-pane="activity" hidden>
+      <div class="toolbar"><select id="evType" aria-label="type">
+        <option value="" data-i18n="ev_all"></option><option value="prescription" data-i18n="t_prescription"></option><option value="skin" data-i18n="t_skin"></option><option value="login" data-i18n="t_login"></option><option value="register" data-i18n="t_register"></option>
+      </select></div>
+      <div class="tablewrap"><table class="data"><thead><tr>
+        <th data-i18n="ev_time"></th><th data-i18n="ev_type"></th><th data-i18n="ev_result"></th><th data-i18n="ev_mode"></th><th data-i18n="ev_user"></th>
+      </tr></thead><tbody id="evBody"></tbody></table></div>
+    </section>
+
+    <section data-pane="meds" hidden>
+      <p class="muted" data-i18n="m_note"></p>
+      <div class="toolbar"><input class="grow" id="mSearch" type="search" data-i18n-ph="m_search" aria-label="search"><button class="btn primary" id="mAdd" type="button"><span data-icon="save"></span><span data-i18n="m_add"></span></button></div>
+      <div class="tablewrap"><table class="data"><thead><tr>
+        <th data-i18n="m_generic"></th><th data-i18n="m_brands"></th><th data-i18n="m_class"></th><th data-i18n="u_actions"></th>
+      </tr></thead><tbody id="mBody"></tbody></table></div>
+    </section>
+
+    <section data-pane="settings" hidden>
+      <div class="card stack" style="max-width:720px">
+        <div class="field"><label for="sBn" data-i18n="se_ann_bn"></label><textarea id="sBn" maxlength="300"></textarea></div>
+        <div class="field"><label for="sEn" data-i18n="se_ann_en"></label><textarea id="sEn" maxlength="300"></textarea><small class="muted" data-i18n="se_ann_hint"></small></div>
+        <label class="chk"><input id="sReg" type="checkbox"><span data-i18n="se_reg"></span></label>
+        <button class="btn primary" id="sSave" type="button" data-i18n="save"></button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="medDlg" aria-labelledby="medTitle">
+    <form id="medForm" style="padding:20px" novalidate>
+      <div class="row between"><h2 id="medTitle" style="margin:0"></h2><button class="icon-btn" id="medClose" type="button" data-i18n-aria="close"><span data-icon="x"></span></button></div>
+      <div id="medErr" class="err" role="alert" hidden style="margin-top:12px"></div>
+      <div class="formgrid" style="margin-top:12px">
+        <div class="field"><label for="m_generic" data-i18n="m_generic"></label><input id="m_generic" type="text" maxlength="80"></div>
+        <div class="field"><label for="m_group" data-i18n="m_group"></label><input id="m_group" type="text" maxlength="60"></div>
+        <div class="field full"><label for="m_brands" data-i18n="m_brands"></label><input id="m_brands" type="text"></div>
+        <div class="field full"><label for="m_class" data-i18n="m_class"></label><input id="m_class" type="text" maxlength="600"></div>
+        <div class="field"><label for="m_use_bn" data-i18n="m_use_bn"></label><textarea id="m_use_bn" maxlength="600"></textarea></div>
+        <div class="field"><label for="m_use_en" data-i18n="m_use_en"></label><textarea id="m_use_en" maxlength="600"></textarea></div>
+        <div class="field"><label for="m_side_bn" data-i18n="m_side_bn"></label><textarea id="m_side_bn" maxlength="600"></textarea></div>
+        <div class="field"><label for="m_side_en" data-i18n="m_side_en"></label><textarea id="m_side_en" maxlength="600"></textarea></div>
+        <div class="field"><label for="m_caution_bn" data-i18n="m_caution_bn"></label><textarea id="m_caution_bn" maxlength="600"></textarea></div>
+        <div class="field"><label for="m_caution_en" data-i18n="m_caution_en"></label><textarea id="m_caution_en" maxlength="600"></textarea></div>
+      </div>
+      <div class="row" style="margin-top:8px"><button class="btn primary" type="submit" data-i18n="save"></button><button class="btn" id="medCancel" type="button" data-i18n="cancel"></button></div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/js/icons.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

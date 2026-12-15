@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>আমার প্যানেল · বাংলা কেয়ার ভিশন এআই</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/panel.css">
+</head>
+<body class="panel-page">
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/"><span class="logo" data-icon="heart"></span><span data-i18n="brand"></span></a>
+      <div class="tools" style="margin-left:auto">
+        <a class="icon-btn acct-link" href="/admin" id="adminLink" hidden data-i18n="admin_link"></a>
+        <button id="langBtn" class="icon-btn" type="button"><span data-icon="languages"></span><span id="langLabel"></span></button>
+        <button id="themeBtn" class="icon-btn" type="button" data-i18n-aria="theme"><span id="themeIcon" data-icon="moon"></span></button>
+        <button id="logoutBtn" class="icon-btn" type="button" data-i18n="logout"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main" hidden>
+    <div class="panel-head">
+      <h1 id="hello"></h1>
+      <p class="muted" id="who"></p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs">
+      <button type="button" role="tab" data-tab="overview" data-i18n="tab_overview"></button>
+      <button type="button" role="tab" data-tab="history" data-i18n="tab_history"></button>
+      <button type="button" role="tab" data-tab="profile" data-i18n="tab_profile"></button>
+    </div>
+
+    <section data-pane="overview" hidden>
+      <div class="stats" id="stats"></div>
+      <div class="row" style="margin-bottom:16px">
+        <a class="btn primary" href="/#/prescription"><span data-icon="pill"></span><span data-i18n="go_rx"></span></a>
+        <a class="btn" href="/#/skin"><span data-icon="scan"></span><span data-i18n="go_skin"></span></a>
+      </div>
+      <div class="banner disclaimer"><span data-icon="shield"></span><div data-i18n="privacy_note"></div></div>
+    </section>
+
+    <section data-pane="history" hidden>
+      <div class="toolbar between"><span class="muted" id="histCount"></span><button class="btn sm danger" id="histClear" type="button" data-i18n="h_clear" hidden></button></div>
+      <div id="histList"></div>
+    </section>
+
+    <section data-pane="profile" hidden>
+      <div class="grid2">
+        <div class="card stack">
+          <h2 data-i18n="tab_profile"></h2>
+          <div class="field"><label for="pName" data-i18n="pr_name"></label><input id="pName" type="text" maxlength="80"></div>
+          <div class="field"><label for="pEmail" data-i18n="pr_email"></label><input id="pEmail" type="email" disabled></div>
+          <button class="btn primary" id="nameSave" type="button" data-i18n="pr_update"></button>
+        </div>
+        <div class="card stack">
+          <h2 data-i18n="pw_title"></h2>
+          <div id="pwErr" class="err" role="alert" hidden></div>
+          <div class="field"><label for="pwCur" data-i18n="pw_current"></label><input id="pwCur" type="password" autocomplete="current-password" maxlength="128"></div>
+          <div class="field"><label for="pwNew" data-i18n="pw_new"></label><input id="pwNew" type="password" autocomplete="new-password" maxlength="128"><small class="muted" data-i18n="f_pw_hint"></small></div>
+          <button class="btn primary" id="pwSave" type="button" data-i18n="save"></button>
+        </div>
+        <div class="card stack">
+          <h2 data-i18n="data_title"></h2>
+          <button class="btn" id="exportBtn" type="button" data-i18n="export"></button>
+        </div>
+        <div class="card stack danger-zone">
+          <h2 data-i18n="delete_acc"></h2>
+          <p class="muted" data-i18n="delete_acc_warn"></p>
+          <div id="delErr" class="err" role="alert" hidden></div>
+          <div class="field"><label for="delPw" data-i18n="delete_acc_pw"></label><input id="delPw" type="password" autocomplete="current-password" maxlength="128"></div>
+          <button class="btn danger" id="delAcc" type="button" data-i18n="delete_acc"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="dlg" aria-labelledby="dlgTitle">
+    <div style="padding:20px">
+      <div class="row between"><h2 id="dlgTitle" style="margin:0"></h2><button class="icon-btn" id="dlgClose" type="button" data-i18n-aria="close"><span data-icon="x"></span></button></div>
+      <div id="dlgBody" style="margin-top:12px"></div>
+    </div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/js/icons.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/panel.js"></script>
+</body>
+</html>

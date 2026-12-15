@@ -1,0 +1,17 @@
+{
+  "name": "bangla-care-vision-ai",
+  "version": "1.1.0",
+  "private": true,
+  "description": "বাংলা কেয়ার ভিশন এআই - Prescription reader and skin condition scanner for Bangla-speaking users",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "test": "node server/smoke-test.js",
+    "create-admin": "node server/create-admin.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
